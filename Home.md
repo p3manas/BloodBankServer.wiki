@@ -5,8 +5,8 @@ Welcome to the BloodBankServer wiki!
    1.2 Tomcat web server 7
    1.3 oracle express edition 10g download and setup.
    1.4 then click on sql plus and login as system/admin as mention during setup of oracle.
-### then sql> SET PAGESIZE 200;
-### sql> SET LINESIZE 140;
+ then sql> SET PAGESIZE 200;
+ sql> SET LINESIZE 140;
 ### **sql> @{yourpath}\way4cause\src\main\webapp\db\support.sql**
 
 2> place this in tomcat web app folder
